@@ -1,16 +1,16 @@
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-  GOGO TQQQ SIGNAL — 2026-12-18
+  GOGO TQQQ SIGNAL — 2026-12-24
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
   ALLOCATION:  0% TQQQ / 100% SGOV
   ACTION:      HOLD — no meaningful change
   PREVIOUS:    0%
 
-  200MA GATE:  ✗ BELOW  (QQQ $677.9 / MA $687.14)
-  VOL (20d):   126.2%  (5d ago: 119.4%)
-  FORMULA:     35% ÷ 126.2% = 0%
+  200MA GATE:  ✗ BELOW  (QQQ $680.84 / MA $688.55)
+  VOL (20d):   86.7%  (5d ago: 127.8%)
+  FORMULA:     35% ÷ 86.7% = 0%
   GUARD:       Standby
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-  https://stegitforme.github.io/tqqq-vol-target/reports/2026-12-18.html
+  https://stegitforme.github.io/tqqq-vol-target/reports/2026-12-24.html
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
